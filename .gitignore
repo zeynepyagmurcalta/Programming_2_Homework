@@ -1,0 +1,7 @@
+*.exe
+*.obj
+*.pdb
+*.log
+*.ipch
+.vs/
+x64/
